@@ -4,7 +4,7 @@ require("dotenv").config();
 
 // Configuration
 const UPDATE_INTERVAL_MS = 15000; // 15 seconds
-const PRICE_API_URL = process.env.PRICE_API_URL || "https://sidiora.exchange/api/price/stats";
+const PRICE_API_URL = process.env.PRICE_API_URL || "https://price-source.invalid/api/price/stats";
 const PAX_PRICE_ORACLE_ADDRESS = process.env.PAX_PRICE_ORACLE_ADDRESS || "0xF94cD7F4b890A0BbeC1031C706fe2eFF293246A0";
 
 // PaxPriceOracle ABI (only what we need)
